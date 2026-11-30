@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <success>Always</success>
+    <xpath>Defs[ResearchProjectDef/defName="Ferny_FragGrenades"]/RecipeDef[defName="MakeFragGrenade"]/researchPrerequisite</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/RecipeDef[defName="MakeFragGrenade"]/researchPrerequisite</xpath>
+      <value>
+        <researchPrerequisite>Ferny_FragGrenades</researchPrerequisite>
+      </value>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <success>Always</success>
+    <xpath>Defs[ResearchProjectDef/defName="Ferny_MolotovCocktails"]/RecipeDef[defName="MakeMolotovCocktail" and not(researchPrerequisite)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/RecipeDef[defName="MakeMolotovCocktail"]</xpath>
+      <value>
+        <researchPrerequisite>Ferny_MolotovCocktails</researchPrerequisite>
+      </value>
+    </match>
+  </Operation>
+</Patch>

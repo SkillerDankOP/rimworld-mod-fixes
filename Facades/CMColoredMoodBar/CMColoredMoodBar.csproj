@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>CMColoredMoodBar</AssemblyName>
+    <AssemblyVersion>1.6.4553.2</AssemblyVersion>
+    <FileVersion>1.6.4553.2</FileVersion>
+    <OutputPath>..\..\Mod\1.7\ColoredMoodBar\Assemblies\</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <DebugType>none</DebugType>
+    <CmbDir Condition="'$(CmbDir)' == ''">C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\2006605356\1.7\Assemblies</CmbDir>
+    <RimWorldDir Condition="'$(RimWorldDir)' == ''">C:\Program Files (x86)\Steam\steamapps\common\RimWorld</RimWorldDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="ColoredMoodBar17" HintPath="$(CmbDir)\ColoredMoodBar17.dll" Private="false" />
+    <Reference Include="Assembly-CSharp" HintPath="$(RimWorldDir)\Assembly-CSharp.dll" Private="false" />
+    <Reference Include="UnityStubs" HintPath="$(RimWorldDir)\UnityStubs.dll" Private="false" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <success>Always</success>
+    <xpath>Defs[not(ToolCapacityDef/defName="NAT_RustedScratch")]/ThingDef/tools/li/capacities/li[.="NAT_RustedScratch"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef/tools/li/capacities/li[.="NAT_RustedScratch"]</xpath>
+      <value>
+        <li>Scratch</li>
+      </value>
+    </match>
+  </Operation>
+</Patch>

@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <success>Always</success>
+    <xpath>Defs[ThingDef[defName="AdvancedBionicEye" and @Abstract="True"] and ThingDef[defName="FSFAdvBionicEye"]]/HediffDef[starts-with(defName,"LTS_EPOE_")]/spawnThingOnRemoved[.="AdvancedBionicEye"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/HediffDef[starts-with(defName,"LTS_EPOE_")]/spawnThingOnRemoved[.="AdvancedBionicEye"]</xpath>
+      <value><spawnThingOnRemoved>FSFAdvBionicEye</spawnThingOnRemoved></value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <success>Always</success>
+    <xpath>Defs[ThingDef[defName="AdvancedBionicEye" and @Abstract="True"] and ThingDef[defName="FSFAdvBionicEye"]]/HediffDef[starts-with(defName,"LTS_EPOE_")]/descriptionHyperlinks/ThingDef[.="AdvancedBionicEye"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/HediffDef[starts-with(defName,"LTS_EPOE_")]/descriptionHyperlinks/ThingDef[.="AdvancedBionicEye"]</xpath>
+      <value><ThingDef>FSFAdvBionicEye</ThingDef></value>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <success>Always</success>
+    <xpath>Defs[ThingDef[defName="AdvancedBionicArm" and @Abstract="True"] and ThingDef[defName="FSFAdvBionicArm"]]/HediffDef[starts-with(defName,"LTS_EPOE_")]/spawnThingOnRemoved[.="AdvancedBionicArm"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/HediffDef[starts-with(defName,"LTS_EPOE_")]/spawnThingOnRemoved[.="AdvancedBionicArm"]</xpath>
+      <value><spawnThingOnRemoved>FSFAdvBionicArm</spawnThingOnRemoved></value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <success>Always</success>
+    <xpath>Defs[ThingDef[defName="AdvancedBionicArm" and @Abstract="True"] and ThingDef[defName="FSFAdvBionicArm"]]/HediffDef[starts-with(defName,"LTS_EPOE_")]/descriptionHyperlinks/ThingDef[.="AdvancedBionicArm"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/HediffDef[starts-with(defName,"LTS_EPOE_")]/descriptionHyperlinks/ThingDef[.="AdvancedBionicArm"]</xpath>
+      <value><ThingDef>FSFAdvBionicArm</ThingDef></value>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <success>Always</success>
+    <xpath>Defs[ThingDef[defName="AdvancedBionicLeg" and @Abstract="True"] and ThingDef[defName="FSFAdvBionicLeg"]]/HediffDef[starts-with(defName,"LTS_EPOE_")]/spawnThingOnRemoved[.="AdvancedBionicLeg"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/HediffDef[starts-with(defName,"LTS_EPOE_")]/spawnThingOnRemoved[.="AdvancedBionicLeg"]</xpath>
+      <value><spawnThingOnRemoved>FSFAdvBionicLeg</spawnThingOnRemoved></value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <success>Always</success>
+    <xpath>Defs[ThingDef[defName="AdvancedBionicLeg" and @Abstract="True"] and ThingDef[defName="FSFAdvBionicLeg"]]/HediffDef[starts-with(defName,"LTS_EPOE_")]/descriptionHyperlinks/ThingDef[.="AdvancedBionicLeg"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/HediffDef[starts-with(defName,"LTS_EPOE_")]/descriptionHyperlinks/ThingDef[.="AdvancedBionicLeg"]</xpath>
+      <value><ThingDef>FSFAdvBionicLeg</ThingDef></value>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <success>Always</success>
+    <xpath>Defs[ThingDef[defName="AdvancedBionicJaw" and @Abstract="True"] and ThingDef[defName="FSFAdvBionicJaw"]]/HediffDef[starts-with(defName,"LTS_EPOE_")]/spawnThingOnRemoved[.="AdvancedBionicJaw"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/HediffDef[starts-with(defName,"LTS_EPOE_")]/spawnThingOnRemoved[.="AdvancedBionicJaw"]</xpath>
+      <value><spawnThingOnRemoved>FSFAdvBionicJaw</spawnThingOnRemoved></value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <success>Always</success>
+    <xpath>Defs[ThingDef[defName="AdvancedBionicJaw" and @Abstract="True"] and ThingDef[defName="FSFAdvBionicJaw"]]/HediffDef[starts-with(defName,"LTS_EPOE_")]/descriptionHyperlinks/ThingDef[.="AdvancedBionicJaw"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/HediffDef[starts-with(defName,"LTS_EPOE_")]/descriptionHyperlinks/ThingDef[.="AdvancedBionicJaw"]</xpath>
+      <value><ThingDef>FSFAdvBionicJaw</ThingDef></value>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <success>Always</success>
+    <xpath>Defs[ThingDef[defName="AdvancedBionicSpine" and @Abstract="True"] and ThingDef[defName="FSFAdvBionicSpine"]]/HediffDef[starts-with(defName,"LTS_EPOE_")]/spawnThingOnRemoved[.="AdvancedBionicSpine"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/HediffDef[starts-with(defName,"LTS_EPOE_")]/spawnThingOnRemoved[.="AdvancedBionicSpine"]</xpath>
+      <value><spawnThingOnRemoved>FSFAdvBionicSpine</spawnThingOnRemoved></value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <success>Always</success>
+    <xpath>Defs[ThingDef[defName="AdvancedBionicSpine" and @Abstract="True"] and ThingDef[defName="FSFAdvBionicSpine"]]/HediffDef[starts-with(defName,"LTS_EPOE_")]/descriptionHyperlinks/ThingDef[.="AdvancedBionicSpine"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/HediffDef[starts-with(defName,"LTS_EPOE_")]/descriptionHyperlinks/ThingDef[.="AdvancedBionicSpine"]</xpath>
+      <value><ThingDef>FSFAdvBionicSpine</ThingDef></value>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <success>Always</success>
+    <xpath>Defs[ThingDef[defName="AdvancedPowerArm" and @Abstract="True"] and ThingDef[defName="FSFAdvBionicPowerArm"]]/HediffDef[starts-with(defName,"LTS_EPOE_")]/spawnThingOnRemoved[.="AdvancedPowerArm"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/HediffDef[starts-with(defName,"LTS_EPOE_")]/spawnThingOnRemoved[.="AdvancedPowerArm"]</xpath>
+      <value><spawnThingOnRemoved>FSFAdvBionicPowerArm</spawnThingOnRemoved></value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <success>Always</success>
+    <xpath>Defs[ThingDef[defName="AdvancedPowerArm" and @Abstract="True"] and ThingDef[defName="FSFAdvBionicPowerArm"]]/HediffDef[starts-with(defName,"LTS_EPOE_")]/descriptionHyperlinks/ThingDef[.="AdvancedPowerArm"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/HediffDef[starts-with(defName,"LTS_EPOE_")]/descriptionHyperlinks/ThingDef[.="AdvancedPowerArm"]</xpath>
+      <value><ThingDef>FSFAdvBionicPowerArm</ThingDef></value>
+    </match>
+  </Operation>
+</Patch>

@@ -1,0 +1,23 @@
+using System.Runtime.CompilerServices;
+using ColoredMoodBar13;
+
+[assembly: TypeForwardedTo(typeof(GenMapUI2))]
+[assembly: TypeForwardedTo(typeof(IconDrawCall))]
+[assembly: TypeForwardedTo(typeof(LoveRelation))]
+[assembly: TypeForwardedTo(typeof(TextureCache))]
+[assembly: TypeForwardedTo(typeof(TruncateLabel))]
+[assembly: TypeForwardedTo(typeof(TruncateLabelKey))]
+[assembly: TypeForwardedTo(typeof(TruncateLabelValue))]
+[assembly: TypeForwardedTo(typeof(RectKey))]
+[assembly: TypeForwardedTo(typeof(MoodLevel))]
+[assembly: TypeForwardedTo(typeof(MessageType))]
+[assembly: TypeForwardedTo(typeof(PortraitMode))]
+[assembly: TypeForwardedTo(typeof(HidingMode))]
+[assembly: TypeForwardedTo(typeof(WeaponShowMode))]
+[assembly: TypeForwardedTo(typeof(Main))]
+[assembly: TypeForwardedTo(typeof(VanillaNotifyRecachedEntries))]
+[assembly: TypeForwardedTo(typeof(VanillaDrawColonist))]
+[assembly: TypeForwardedTo(typeof(MoodPatch))]
+[assembly: TypeForwardedTo(typeof(MoodCache))]
+[assembly: TypeForwardedTo(typeof(MoodPatchSettings))]
+[assembly: TypeForwardedTo(typeof(MoodPatchMod))]

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Waylith Load Abort Fixture</name>
+  <author>local</author>
+  <packageId>local.waylithloadabortfixture</packageId>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <description>Test fixture for WaylithHotfixes/Tests/load_abort_check.py: a DefOf whose field type lives in a dependency that is not installed. Never activate it in a real mod list.</description>
+  <modDependencies>
+    <li>
+      <packageId>local.waylithloadabortmissing</packageId>
+      <displayName>Missing dependency</displayName>
+    </li>
+  </modDependencies>
+</ModMetaData>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Mod Fixes</name>
+  <author>SkillerDankOP</author>
+  <packageId>skillerdankop.modfixes</packageId>
+  <url>https://github.com/SkillerDankOP/rimworld-mod-fixes</url>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modVersion>0.1.0</modVersion>
+  <description>Fixes for mods that break under RimWorld 1.7, guards that keep one broken mod from taking others down, and reports that say which mod is to blame.
+
+Fixed: Graphics Settings+ texture loading and invalid DDS textures, Better Stacktraces, Humanoid Alien Races next to Anomaly Patch, Close Settlements, Micro Comms Console, Mechs in Colonist Bar with Colored Mood Bar, Useful Marks, Map Mode Framework next to ReGrowth, TD Find Lib float sub-menus, Growth Vats Overclocked log spam, unreadable XML patch files (replacing RWLayout's guard), and XML patch repairs for several Combat Extended add-ons.
+
+Guards: one failing Harmony patch class no longer stops the rest of its mod; an XML patch whose target another mod removed counts as applied; repeated errors are damped and counted by mod and method. Errors from mod patches these fixes supersede are held back and shown only if the matching self-check fails.
+
+Place it right after Harmony so its guards cover every mod that loads after it; the fixes themselves work at any position. Launch options: -ModFixesNoDamp, -ModFixesNoArbitration.</description>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+  </loadAfter>
+  <loadBefore>
+    <li>Neronix17.CosmoRim.MicroCommsConsole</li>
+    <li>jelly.Bar0th.CloseSettlements</li>
+  </loadBefore>
+</ModMetaData>

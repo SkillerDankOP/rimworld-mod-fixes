@@ -31,8 +31,8 @@ Some favourite mods throw errors or stop loading under RimWorld 1.7. Mod Fixes r
 - Safe to add or remove at any time; it changes no save data.
 
 ## More mods by SkillerDankOP
-- [Performance Helper](https://github.com/SkillerDankOP/rimworld-performance-helper)
-- [Minds](https://github.com/SkillerDankOP/rimworld-minds)
+- [Performance Helper](https://steamcommunity.com/sharedfiles/filedetails/?id=3848549396)
+- [Minds](https://steamcommunity.com/sharedfiles/filedetails/?id=3848547369)
 
 ## Source and issues
 [github.com/SkillerDankOP/rimworld-mod-fixes](https://github.com/SkillerDankOP/rimworld-mod-fixes)
@@ -47,3 +47,6 @@ Some favourite mods throw errors or stop loading under RimWorld 1.7. Mod Fixes r
 - `Facades/`: the type-forwarding assembly for Colored Mood Bar.
 - `Tests/`: load-abort fixture mods and the script that boots them.
 - `tools/`: log scanners for bug reports, and the CI check.
+
+## Steam Workshop
+[Mod Fixes](https://steamcommunity.com/sharedfiles/filedetails/?id=3848549353)
